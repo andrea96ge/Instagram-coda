@@ -1979,7 +1979,9 @@
             "testo": "📣 Approva l'uscita (13:30)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "08:03"
           },
           {
             "chiave": "storia-2026-11-29-manuale-11",
