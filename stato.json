@@ -1328,7 +1328,8 @@
       "pubblicato_il": "2026-11-22T13:31"
     },
     "2026-11-29-ironico-07": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "7244d435d30e"
     }
   },
   "offset_telegram": 396552124,
