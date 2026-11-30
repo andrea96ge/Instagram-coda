@@ -2041,12 +2041,52 @@
           "rispettato": null,
           "visto": true
         }
+      },
+      "2026-11-30": {
+        "voci": [
+          {
+            "chiave": "storia-2026-11-30-manuale-12",
+            "testo": "📲 12:30 storia: Sondaggio Foto",
+            "tasto": "📲 Storia 12:30",
+            "dalle": "12:30",
+            "richiamo": true
+          },
+          {
+            "chiave": "storia-2026-11-30-manuale-34",
+            "testo": "📲 18:30 storia: Musica Gigli",
+            "tasto": "📲 Storia 18:30",
+            "dalle": "18:30",
+            "richiamo": true
+          },
+          {
+            "chiave": "prepara-2026-12-06-ironico-08",
+            "testo": "🎨 Manca Calaf (esce dom 6)",
+            "tasto": "🎨 Prepara"
+          },
+          {
+            "chiave": "contatti",
+            "testo": "🤝 15 min di contatti: 5 commenti e risposte",
+            "tasto": "🤝 Contatti",
+            "richiamo": true,
+            "impegno": true
+          },
+          {
+            "chiave": "una-Risposta salvata «cartellone» con il lis",
+            "testo": "📌 Risposta salvata «cartellone»",
+            "tasto": "📌 Cartellone",
+            "una_volta": "Risposta salvata «cartellone» con il listino: chiedi a Claude i passaggi."
+          }
+        ],
+        "inviati": {},
+        "visto": false,
+        "entro": null,
+        "messaggio": 290
       }
     },
     "fatti_una_volta": [
       "Prima del post di oggi alle 15: nella bio di Instagram metti il link https://weboperadesign.com (Modifica profilo, Link).",
       "Permesso per leggere gli Insights: chiedi a Claude i passaggi."
     ],
-    "fissato": 281
+    "fissato": 290
   }
 }
