@@ -2081,11 +2081,27 @@
         ],
         "inviati": {
           "ping": true,
-          "sollecito": true
+          "sollecito": true,
+          "sera": true
         },
         "visto": false,
         "entro": null,
-        "messaggio": 290
+        "messaggio": 290,
+        "bilancio": {
+          "contatti": false,
+          "approva": null,
+          "storie": [
+            0,
+            2
+          ],
+          "voci": [
+            0,
+            5
+          ],
+          "entro": null,
+          "rispettato": null,
+          "visto": false
+        }
       }
     },
     "fatti_una_volta": [
