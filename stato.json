@@ -177,10 +177,12 @@
       "pubblicato_il": "2026-11-28T12:07"
     },
     "2026-12-01-reel-07": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "51263b0ec2c8",
       "approvato_il": "2026-12-01T07:39",
-      "iniziata_il": "2026-12-01T19:30"
+      "iniziata_il": "2026-12-01T19:30",
+      "media_id": "18363516910265885",
+      "pubblicato_il": "2026-12-01T19:30"
     },
     "2026-12-02-cartellone-04": {
       "stato": "in_coda"
