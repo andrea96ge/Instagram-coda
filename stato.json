@@ -177,7 +177,8 @@
       "pubblicato_il": "2026-11-28T12:07"
     },
     "2026-12-01-reel-07": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "51263b0ec2c8"
     },
     "2026-12-02-cartellone-04": {
       "stato": "in_coda"
