@@ -2112,7 +2112,9 @@
             "testo": "📣 Approva l'uscita (19:30)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "07:39"
           },
           {
             "chiave": "prepara-2026-12-06-ironico-08",
