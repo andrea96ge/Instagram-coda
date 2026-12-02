@@ -2170,7 +2170,9 @@
             "testo": "📣 Approva l'uscita (13:00)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "08:39"
           },
           {
             "chiave": "storia-2026-12-02-manuale-35",
