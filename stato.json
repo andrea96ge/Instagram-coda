@@ -185,10 +185,12 @@
       "pubblicato_il": "2026-12-01T19:30"
     },
     "2026-12-02-cartellone-04": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "7aa8e3c72260",
       "approvato_il": "2026-12-02T08:39",
-      "iniziata_il": "2026-12-02T13:07"
+      "iniziata_il": "2026-12-02T13:07",
+      "media_id": "18098540105695401",
+      "pubblicato_il": "2026-12-02T13:07"
     },
     "2026-12-03-storia-13": {
       "stato": "in_coda"
