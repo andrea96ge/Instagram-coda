@@ -2205,11 +2205,27 @@
           }
         ],
         "inviati": {
-          "sollecito": true
+          "sollecito": true,
+          "sera": true
         },
         "visto": true,
         "entro": null,
-        "messaggio": 315
+        "messaggio": 315,
+        "bilancio": {
+          "contatti": false,
+          "approva": true,
+          "storie": [
+            0,
+            1
+          ],
+          "voci": [
+            1,
+            5
+          ],
+          "entro": null,
+          "rispettato": null,
+          "visto": true
+        }
       }
     },
     "fatti_una_volta": [
