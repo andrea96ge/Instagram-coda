@@ -185,8 +185,9 @@
       "pubblicato_il": "2026-12-01T19:30"
     },
     "2026-12-02-cartellone-04": {
-      "stato": "in_attesa",
-      "hash": "7aa8e3c72260"
+      "stato": "approvato",
+      "hash": "7aa8e3c72260",
+      "approvato_il": "2026-12-02T08:39"
     },
     "2026-12-03-storia-13": {
       "stato": "in_coda"
@@ -1342,7 +1343,7 @@
       "pubblicato_il": "2026-11-29T13:37"
     }
   },
-  "offset_telegram": 396552129,
+  "offset_telegram": 396552131,
   "riepilogo": "2026-12-02",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -2198,7 +2199,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 315
       }
