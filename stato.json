@@ -193,10 +193,12 @@
       "pubblicato_il": "2026-12-02T13:07"
     },
     "2026-12-03-storia-13": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "4022a5288ced",
       "approvato_il": "2026-12-03T09:06",
-      "iniziata_il": "2026-12-03T12:37"
+      "iniziata_il": "2026-12-03T12:37",
+      "media_id": "17934056346424118",
+      "pubblicato_il": "2026-12-03T12:37"
     },
     "2026-12-04-lessico-05": {
       "stato": "in_coda"
