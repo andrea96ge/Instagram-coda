@@ -193,7 +193,8 @@
       "pubblicato_il": "2026-12-02T13:07"
     },
     "2026-12-03-storia-13": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "4022a5288ced"
     },
     "2026-12-04-lessico-05": {
       "stato": "in_coda"
