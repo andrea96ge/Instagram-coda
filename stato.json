@@ -201,8 +201,9 @@
       "pubblicato_il": "2026-12-03T12:37"
     },
     "2026-12-04-lessico-05": {
-      "stato": "in_attesa",
-      "hash": "889b671bcaba"
+      "stato": "approvato",
+      "hash": "889b671bcaba",
+      "approvato_il": "2026-12-04T09:24"
     },
     "2026-12-05-storia-14": {
       "stato": "in_coda"
@@ -1357,7 +1358,7 @@
       "pubblicato_il": "2026-11-29T13:37"
     }
   },
-  "offset_telegram": 396552135,
+  "offset_telegram": 396552137,
   "riepilogo": "2026-12-04",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -2320,7 +2321,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 343
       }
