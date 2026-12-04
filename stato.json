@@ -2326,11 +2326,27 @@
           }
         ],
         "inviati": {
-          "sollecito": true
+          "sollecito": true,
+          "sera": true
         },
         "visto": true,
         "entro": null,
-        "messaggio": 343
+        "messaggio": 343,
+        "bilancio": {
+          "contatti": false,
+          "approva": true,
+          "storie": [
+            0,
+            0
+          ],
+          "voci": [
+            1,
+            4
+          ],
+          "entro": null,
+          "rispettato": null,
+          "visto": true
+        }
       }
     },
     "fatti_una_volta": [
