@@ -201,10 +201,12 @@
       "pubblicato_il": "2026-12-03T12:37"
     },
     "2026-12-04-lessico-05": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "889b671bcaba",
       "approvato_il": "2026-12-04T09:24",
-      "iniziata_il": "2026-12-04T18:37"
+      "iniziata_il": "2026-12-04T18:37",
+      "media_id": "18068642441795294",
+      "pubblicato_il": "2026-12-04T18:37"
     },
     "2026-12-05-storia-14": {
       "stato": "in_coda"
