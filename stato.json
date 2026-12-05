@@ -214,10 +214,12 @@
       "promemoria": true
     },
     "2026-12-05-reel-08": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "9301b9191a29",
       "approvato_il": "2026-12-05T08:01",
-      "iniziata_il": "2026-12-05T12:07"
+      "iniziata_il": "2026-12-05T12:07",
+      "media_id": "18162099394513650",
+      "pubblicato_il": "2026-12-05T12:07"
     },
     "2026-12-07-storia-15": {
       "stato": "in_coda"
