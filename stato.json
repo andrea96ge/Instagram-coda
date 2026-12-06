@@ -1368,11 +1368,12 @@
       "pubblicato_il": "2026-11-29T13:37"
     },
     "2026-12-06-ironico-08": {
-      "stato": "in_attesa",
-      "hash": "b5a61058fded"
+      "stato": "approvato",
+      "hash": "b5a61058fded",
+      "approvato_il": "2026-12-06T17:45"
     }
   },
-  "offset_telegram": 396552138,
+  "offset_telegram": 396552140,
   "riepilogo": "2026-12-06",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -2453,7 +2454,7 @@
         "inviati": {
           "ping": true
         },
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 365
       }
