@@ -1276,12 +1276,13 @@ UID:2027-01-03-ironico-12@weboperadesign
 DTSTAMP:20261107T000000Z
 DTSTART:20270103T123000Z
 DTEND:20270103T124500Z
-SUMMARY:Manca Alfredo
+SUMMARY:Ironico Lirica
 DESCRIPTION:Uscita: domenica 3 gennaio\, ore 13:30.\n\nCosa devi fare:\n1. 
- Crea il personaggio (Alfredo) ed esportalo in PNG con sfondo trasparente\,
-  come il Duca.\n2. Mandalo a Claude entro il giorno prima: senza illustraz
- ione il post non esce.\n3. Alle 7:30 arriva su Telegram con l'anteprima: t
- occa Approva\, altrimenti non esce.
+ Alle 7:30 arriva su Telegram con l'anteprima: tocca Approva\, altrimenti n
+ on esce.\n2. Poi esce da solo alle 13:30\, con il primo commento.\n3. Dopo
+  l'uscita: fissa il primo commento e rispondi ai commenti.
+URL:https://andrea96ge.github.io/Instagram-coda/media/2027-01-03-ironico-12
+ /1.jpg
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
