@@ -1368,10 +1368,12 @@
       "pubblicato_il": "2026-11-29T13:37"
     },
     "2026-12-06-ironico-08": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "b5a61058fded",
       "approvato_il": "2026-12-06T17:45",
-      "iniziata_il": "2026-12-06T19:07"
+      "iniziata_il": "2026-12-06T19:07",
+      "media_id": "17916363000564498",
+      "pubblicato_il": "2026-12-06T19:07"
     },
     "2026-12-13-ironico-09": {
       "stato": "in_coda"
