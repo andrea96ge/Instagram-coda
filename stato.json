@@ -1368,9 +1368,10 @@
       "pubblicato_il": "2026-11-29T13:37"
     },
     "2026-12-06-ironico-08": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "b5a61058fded",
-      "approvato_il": "2026-12-06T17:45"
+      "approvato_il": "2026-12-06T17:45",
+      "iniziata_il": "2026-12-06T19:07"
     },
     "2026-12-13-ironico-09": {
       "stato": "in_coda"
