@@ -2413,12 +2413,49 @@
           "rispettato": null,
           "visto": true
         }
+      },
+      "2026-12-06": {
+        "voci": [
+          {
+            "chiave": "prepara-2026-12-06-ironico-08",
+            "testo": "🎨 Manca Calaf (esce dom 6)",
+            "tasto": "🎨 Prepara"
+          },
+          {
+            "chiave": "prepara-2026-12-13-ironico-09",
+            "testo": "🎨 Manca Lady Macbeth (esce dom 13)",
+            "tasto": "🎨 Prepara"
+          },
+          {
+            "chiave": "contatti",
+            "testo": "🤝 15 min di contatti: 5 commenti e risposte",
+            "tasto": "🤝 Contatti",
+            "richiamo": true,
+            "impegno": true
+          },
+          {
+            "chiave": "domenica",
+            "testo": "📊 Numeri della settimana",
+            "tasto": "📊 Numeri",
+            "richiamo": true
+          },
+          {
+            "chiave": "una-Risposta salvata «cartellone» con il lis",
+            "testo": "📌 Risposta salvata «cartellone»",
+            "tasto": "📌 Cartellone",
+            "una_volta": "Risposta salvata «cartellone» con il listino: chiedi a Claude i passaggi."
+          }
+        ],
+        "inviati": {},
+        "visto": false,
+        "entro": null,
+        "messaggio": 365
       }
     },
     "fatti_una_volta": [
       "Prima del post di oggi alle 15: nella bio di Instagram metti il link https://weboperadesign.com (Modifica profilo, Link).",
       "Permesso per leggere gli Insights: chiedi a Claude i passaggi."
     ],
-    "fissato": 355
+    "fissato": 365
   }
 }
