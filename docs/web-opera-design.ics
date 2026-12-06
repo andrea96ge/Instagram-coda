@@ -978,12 +978,13 @@ UID:2026-12-20-ironico-10@weboperadesign
 DTSTAMP:20261107T000000Z
 DTSTART:20261220T123000Z
 DTEND:20261220T124500Z
-SUMMARY:Manca Rodolfo
+SUMMARY:Ironico Lirica
 DESCRIPTION:Uscita: domenica 20 dicembre\, ore 13:30.\n\nCosa devi fare:\n1
- . Crea il personaggio (Rodolfo) ed esportalo in PNG con sfondo trasparente
- \, come il Duca.\n2. Mandalo a Claude entro il giorno prima: senza illustr
- azione il post non esce.\n3. Alle 7:30 arriva su Telegram con l'anteprima:
-  tocca Approva\, altrimenti non esce.
+ . Alle 7:30 arriva su Telegram con l'anteprima: tocca Approva\, altrimenti
+  non esce.\n2. Poi esce da solo alle 13:30\, con il primo commento.\n3. Do
+ po l'uscita: fissa il primo commento e rispondi ai commenti.
+URL:https://andrea96ge.github.io/Instagram-coda/media/2026-12-20-ironico-10
+ /1.jpg
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
