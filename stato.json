@@ -1371,6 +1371,12 @@
       "stato": "approvato",
       "hash": "b5a61058fded",
       "approvato_il": "2026-12-06T17:45"
+    },
+    "2026-12-13-ironico-09": {
+      "stato": "in_coda"
+    },
+    "2026-12-27-ironico-11": {
+      "stato": "in_coda"
     }
   },
   "offset_telegram": 396552140,
