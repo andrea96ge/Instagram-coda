@@ -1380,6 +1380,12 @@
     },
     "2026-12-27-ironico-11": {
       "stato": "in_coda"
+    },
+    "2026-12-20-ironico-10": {
+      "stato": "in_coda"
+    },
+    "2027-01-03-ironico-12": {
+      "stato": "in_coda"
     }
   },
   "offset_telegram": 396552140,
@@ -2462,11 +2468,27 @@
         ],
         "inviati": {
           "ping": true,
-          "sollecito": true
+          "sollecito": true,
+          "sera": true
         },
         "visto": true,
         "entro": null,
-        "messaggio": 365
+        "messaggio": 365,
+        "bilancio": {
+          "contatti": false,
+          "approva": null,
+          "storie": [
+            0,
+            0
+          ],
+          "voci": [
+            0,
+            5
+          ],
+          "entro": null,
+          "rispettato": null,
+          "visto": true
+        }
       }
     },
     "fatti_una_volta": [
