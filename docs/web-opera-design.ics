@@ -676,6 +676,20 @@ DESCRIPTION:Uscita: domenica 6 dicembre\, ore 13:30.\n\nCosa devi fare:\n1.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-06-ironico-08@weboperadesign
+DTSTAMP:20261107T000000Z
+DTSTART:20261206T180000Z
+DTEND:20261206T181500Z
+SUMMARY:Ironico Lirica
+DESCRIPTION:Uscita: domenica 6 dicembre\, ore 19:00.\n\nCosa devi fare:\n1.
+  Alle 7:30 arriva su Telegram con l'anteprima: tocca Approva\, altrimenti 
+ non esce.\n2. Poi esce da solo alle 19:00\, con il primo commento.\n3. Dop
+ o l'uscita: fissa il primo commento e rispondi ai commenti.
+URL:https://andrea96ge.github.io/Instagram-coda/media/2026-12-06-ironico-08
+ /1.jpg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-07-storia-15@weboperadesign
 DTSTAMP:20261107T000000Z
 DTSTART:20261207T113000Z
