@@ -2501,7 +2501,9 @@
             "testo": "📣 Approva le 2 uscite (12:30, 19:30)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "07:39"
           },
           {
             "chiave": "contatti",
