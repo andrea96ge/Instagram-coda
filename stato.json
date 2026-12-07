@@ -222,9 +222,10 @@
       "pubblicato_il": "2026-12-05T12:07"
     },
     "2026-12-07-storia-15": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "1bc26be1e67c",
-      "approvato_il": "2026-12-07T07:39"
+      "approvato_il": "2026-12-07T07:39",
+      "iniziata_il": "2026-12-07T12:37"
     },
     "2026-12-08-reel-09": {
       "stato": "in_coda"
