@@ -230,8 +230,9 @@
       "pubblicato_il": "2026-12-07T12:37"
     },
     "2026-12-08-reel-09": {
-      "stato": "in_attesa",
-      "hash": "f930e796045a"
+      "stato": "pubblicato",
+      "pubblicato_il": "2026-12-08T12:00",
+      "nota": "Pubblicato a mano da Andrea su Instagram"
     },
     "2026-12-09-cartellone-05": {
       "stato": "in_coda"
