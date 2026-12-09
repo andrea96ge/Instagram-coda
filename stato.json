@@ -235,9 +235,10 @@
       "nota": "Pubblicato a mano da Andrea su Instagram"
     },
     "2026-12-09-cartellone-05": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "f4df72ae6782",
-      "approvato_il": "2026-12-09T07:49"
+      "approvato_il": "2026-12-09T07:49",
+      "iniziata_il": "2026-12-09T13:07"
     },
     "2026-12-10-storia-16": {
       "stato": "in_coda"
