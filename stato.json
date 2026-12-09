@@ -235,7 +235,8 @@
       "nota": "Pubblicato a mano da Andrea su Instagram"
     },
     "2026-12-09-cartellone-05": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "f4df72ae6782"
     },
     "2026-12-10-storia-16": {
       "stato": "in_coda"
