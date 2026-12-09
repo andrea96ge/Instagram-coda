@@ -235,8 +235,9 @@
       "nota": "Pubblicato a mano da Andrea su Instagram"
     },
     "2026-12-09-cartellone-05": {
-      "stato": "in_attesa",
-      "hash": "f4df72ae6782"
+      "stato": "approvato",
+      "hash": "f4df72ae6782",
+      "approvato_il": "2026-12-09T07:49"
     },
     "2026-12-10-storia-16": {
       "stato": "in_coda"
@@ -1401,7 +1402,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552142,
+  "offset_telegram": 396552144,
   "riepilogo": "2026-12-09",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -2624,7 +2625,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 403
       }
