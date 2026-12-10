@@ -243,9 +243,10 @@
       "pubblicato_il": "2026-12-09T13:07"
     },
     "2026-12-10-storia-16": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "2b039969afc8",
-      "approvato_il": "2026-12-10T07:31"
+      "approvato_il": "2026-12-10T07:31",
+      "iniziata_il": "2026-12-10T12:37"
     },
     "2026-12-11-lessico-06": {
       "stato": "in_coda"
