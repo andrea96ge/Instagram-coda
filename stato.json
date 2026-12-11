@@ -253,7 +253,8 @@
     "2026-12-11-lessico-06": {
       "stato": "in_attesa",
       "hash": "da268c5c2d25",
-      "approvato_il": "2026-12-11T18:33"
+      "approvato_il": "2026-12-11T18:33",
+      "promemoria": true
     },
     "2026-12-12-storia-17": {
       "stato": "in_coda"
