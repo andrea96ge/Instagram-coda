@@ -251,11 +251,13 @@
       "pubblicato_il": "2026-12-10T12:37"
     },
     "2026-12-11-lessico-06": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "da268c5c2d25",
       "approvato_il": "2026-12-11T21:22",
       "promemoria": true,
-      "iniziata_il": "2026-12-11T21:22"
+      "iniziata_il": "2026-12-11T21:22",
+      "media_id": "18141422476639816",
+      "pubblicato_il": "2026-12-11T21:22"
     },
     "2026-12-12-storia-17": {
       "stato": "in_coda"
