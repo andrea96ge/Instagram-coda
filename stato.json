@@ -2736,7 +2736,8 @@
           }
         ],
         "inviati": {
-          "ping": true
+          "ping": true,
+          "sollecito": true
         },
         "visto": true,
         "entro": null,
