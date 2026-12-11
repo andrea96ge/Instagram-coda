@@ -251,7 +251,8 @@
       "pubblicato_il": "2026-12-10T12:37"
     },
     "2026-12-11-lessico-06": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "da268c5c2d25"
     },
     "2026-12-12-storia-17": {
       "stato": "in_coda"
