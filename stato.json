@@ -265,9 +265,10 @@
       "promemoria": true
     },
     "2026-12-12-reel-10": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "2f95f6f32b3c",
-      "approvato_il": "2026-12-12T10:08"
+      "approvato_il": "2026-12-12T10:08",
+      "iniziata_il": "2026-12-12T12:07"
     },
     "2026-12-15-reel-11": {
       "stato": "in_coda"
