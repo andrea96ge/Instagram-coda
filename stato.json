@@ -264,8 +264,9 @@
       "hash": "39f49ee7fe6d"
     },
     "2026-12-12-reel-10": {
-      "stato": "in_attesa",
-      "hash": "2f95f6f32b3c"
+      "stato": "approvato",
+      "hash": "2f95f6f32b3c",
+      "approvato_il": "2026-12-12T10:08"
     },
     "2026-12-15-reel-11": {
       "stato": "in_coda"
@@ -1423,7 +1424,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552149,
+  "offset_telegram": 396552150,
   "riepilogo": "2026-12-12",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -2791,7 +2792,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 445
       }
