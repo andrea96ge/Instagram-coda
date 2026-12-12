@@ -261,7 +261,8 @@
     },
     "2026-12-12-storia-17": {
       "stato": "in_attesa",
-      "hash": "39f49ee7fe6d"
+      "hash": "39f49ee7fe6d",
+      "promemoria": true
     },
     "2026-12-12-reel-10": {
       "stato": "approvato",
