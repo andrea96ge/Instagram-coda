@@ -264,7 +264,8 @@
       "hash": "39f49ee7fe6d"
     },
     "2026-12-12-reel-10": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "2f95f6f32b3c"
     },
     "2026-12-15-reel-11": {
       "stato": "in_coda"
