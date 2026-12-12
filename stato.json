@@ -260,7 +260,7 @@
       "pubblicato_il": "2026-12-11T21:22"
     },
     "2026-12-12-storia-17": {
-      "stato": "in_attesa",
+      "stato": "rifiutato",
       "hash": "39f49ee7fe6d",
       "promemoria": true
     },
@@ -1425,7 +1425,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552150,
+  "offset_telegram": 396552151,
   "riepilogo": "2026-12-12",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
