@@ -1416,10 +1416,12 @@
       "pubblicato_il": "2026-12-06T19:07"
     },
     "2026-12-13-ironico-09": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "0affa6952a35",
       "approvato_il": "2026-12-13T10:45",
-      "iniziata_il": "2026-12-13T13:37"
+      "iniziata_il": "2026-12-13T13:37",
+      "media_id": "17895986406455239",
+      "pubblicato_il": "2026-12-13T13:37"
     },
     "2026-12-27-ironico-11": {
       "stato": "in_coda"
