@@ -1416,7 +1416,8 @@
       "pubblicato_il": "2026-12-06T19:07"
     },
     "2026-12-13-ironico-09": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "0affa6952a35"
     },
     "2026-12-27-ironico-11": {
       "stato": "in_coda"
