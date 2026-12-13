@@ -1416,8 +1416,9 @@
       "pubblicato_il": "2026-12-06T19:07"
     },
     "2026-12-13-ironico-09": {
-      "stato": "in_attesa",
-      "hash": "0affa6952a35"
+      "stato": "approvato",
+      "hash": "0affa6952a35",
+      "approvato_il": "2026-12-13T10:45"
     },
     "2026-12-27-ironico-11": {
       "stato": "in_coda"
@@ -1429,7 +1430,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552151,
+  "offset_telegram": 396552153,
   "riepilogo": "2026-12-13",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -2851,7 +2852,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 458
       }
