@@ -2905,11 +2905,27 @@
         ],
         "inviati": {
           "ping": true,
-          "sollecito": true
+          "sollecito": true,
+          "sera": true
         },
         "visto": false,
         "entro": null,
-        "messaggio": 466
+        "messaggio": 466,
+        "bilancio": {
+          "contatti": false,
+          "approva": null,
+          "storie": [
+            0,
+            1
+          ],
+          "voci": [
+            0,
+            3
+          ],
+          "entro": null,
+          "rispettato": null,
+          "visto": false
+        }
       }
     },
     "fatti_una_volta": [
