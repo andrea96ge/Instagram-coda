@@ -273,9 +273,10 @@
       "pubblicato_il": "2026-12-12T12:07"
     },
     "2026-12-15-reel-11": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "7f421d25825e",
-      "approvato_il": "2026-12-15T07:31"
+      "approvato_il": "2026-12-15T07:31",
+      "iniziata_il": "2026-12-15T19:37"
     },
     "2026-12-16-cartellone-06": {
       "stato": "in_coda"
