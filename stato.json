@@ -281,7 +281,8 @@
       "pubblicato_il": "2026-12-15T19:37"
     },
     "2026-12-16-cartellone-06": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "c3c4b9cf8033"
     },
     "2026-12-17-storia-19": {
       "stato": "in_coda"
