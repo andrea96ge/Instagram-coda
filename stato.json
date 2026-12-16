@@ -281,9 +281,10 @@
       "pubblicato_il": "2026-12-15T19:37"
     },
     "2026-12-16-cartellone-06": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "c3c4b9cf8033",
-      "approvato_il": "2026-12-16T08:29"
+      "approvato_il": "2026-12-16T08:29",
+      "iniziata_il": "2026-12-16T13:07"
     },
     "2026-12-17-storia-19": {
       "stato": "in_coda"
