@@ -289,9 +289,10 @@
       "pubblicato_il": "2026-12-16T13:07"
     },
     "2026-12-17-storia-19": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "092d33b69616",
-      "approvato_il": "2026-12-17T07:31"
+      "approvato_il": "2026-12-17T07:31",
+      "iniziata_il": "2026-12-17T12:37"
     },
     "2026-12-18-lessico-07": {
       "stato": "in_coda"
