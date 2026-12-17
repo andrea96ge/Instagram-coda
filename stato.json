@@ -419,9 +419,10 @@
       "pubblicato_il": "2026-12-10T19:37"
     },
     "2026-12-17-reel-23": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "781d83e4db18",
-      "approvato_il": "2026-12-17T07:31"
+      "approvato_il": "2026-12-17T07:31",
+      "iniziata_il": "2026-12-17T19:37"
     },
     "2026-12-21-reel-28": {
       "stato": "in_coda"
