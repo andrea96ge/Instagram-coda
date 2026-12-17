@@ -289,8 +289,9 @@
       "pubblicato_il": "2026-12-16T13:07"
     },
     "2026-12-17-storia-19": {
-      "stato": "in_attesa",
-      "hash": "092d33b69616"
+      "stato": "approvato",
+      "hash": "092d33b69616",
+      "approvato_il": "2026-12-17T07:31"
     },
     "2026-12-18-lessico-07": {
       "stato": "in_coda"
@@ -415,8 +416,9 @@
       "pubblicato_il": "2026-12-10T19:37"
     },
     "2026-12-17-reel-23": {
-      "stato": "in_attesa",
-      "hash": "781d83e4db18"
+      "stato": "approvato",
+      "hash": "781d83e4db18",
+      "approvato_il": "2026-12-17T07:31"
     },
     "2026-12-21-reel-28": {
       "stato": "in_coda"
@@ -1445,7 +1447,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552157,
+  "offset_telegram": 396552162,
   "riepilogo": "2026-12-17",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3059,7 +3061,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 501
       }
