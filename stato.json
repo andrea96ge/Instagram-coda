@@ -297,10 +297,12 @@
       "pubblicato_il": "2026-12-17T12:37"
     },
     "2026-12-18-lessico-07": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "6fc24270321a",
       "approvato_il": "2026-12-18T07:55",
-      "iniziata_il": "2026-12-18T18:37"
+      "iniziata_il": "2026-12-18T18:37",
+      "media_id": "18120014504335192",
+      "pubblicato_il": "2026-12-18T18:37"
     },
     "2026-12-19-storia-20": {
       "stato": "in_coda"
