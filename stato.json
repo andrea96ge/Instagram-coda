@@ -309,9 +309,10 @@
       "hash": "adc67b527df0"
     },
     "2026-12-19-reel-12": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "3d61b60ed08b",
-      "approvato_il": "2026-12-19T07:31"
+      "approvato_il": "2026-12-19T07:31",
+      "iniziata_il": "2026-12-19T12:07"
     },
     "2026-12-20-storia-29": {
       "stato": "in_coda"
