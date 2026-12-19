@@ -309,7 +309,8 @@
       "hash": "adc67b527df0"
     },
     "2026-12-19-reel-12": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "3d61b60ed08b"
     },
     "2026-12-20-storia-29": {
       "stato": "in_coda"
