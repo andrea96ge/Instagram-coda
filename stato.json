@@ -1460,11 +1460,13 @@
       "stato": "in_coda"
     },
     "2026-12-20-ironico-10": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "7a6242dca689",
       "promemoria": true,
       "approvato_il": "2026-12-20T16:26",
-      "iniziata_il": "2026-12-20T16:26"
+      "iniziata_il": "2026-12-20T16:26",
+      "media_id": "18119699740843280",
+      "pubblicato_il": "2026-12-20T16:26"
     },
     "2027-01-03-ironico-12": {
       "stato": "in_coda"
