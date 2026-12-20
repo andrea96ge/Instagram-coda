@@ -1460,15 +1460,16 @@
       "stato": "in_coda"
     },
     "2026-12-20-ironico-10": {
-      "stato": "in_attesa",
+      "stato": "approvato",
       "hash": "7a6242dca689",
-      "promemoria": true
+      "promemoria": true,
+      "approvato_il": "2026-12-20T16:26"
     },
     "2027-01-03-ironico-12": {
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552165,
+  "offset_telegram": 396552167,
   "riepilogo": "2026-12-20",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3242,7 +3243,7 @@
         "inviati": {
           "ping": true
         },
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 542
       }
