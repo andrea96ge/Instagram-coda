@@ -318,7 +318,8 @@
     },
     "2026-12-20-storia-29": {
       "stato": "in_attesa",
-      "hash": "2e8208dda833"
+      "hash": "2e8208dda833",
+      "promemoria": true
     },
     "2026-12-22-reel-13": {
       "stato": "in_coda"
