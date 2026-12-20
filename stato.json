@@ -1459,7 +1459,8 @@
       "stato": "in_coda"
     },
     "2026-12-20-ironico-10": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "7a6242dca689"
     },
     "2027-01-03-ironico-12": {
       "stato": "in_coda"
