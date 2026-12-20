@@ -317,9 +317,10 @@
       "pubblicato_il": "2026-12-19T12:07"
     },
     "2026-12-20-storia-29": {
-      "stato": "in_attesa",
+      "stato": "approvato",
       "hash": "2e8208dda833",
-      "promemoria": true
+      "promemoria": true,
+      "approvato_il": "2026-12-20T18:39"
     },
     "2026-12-22-reel-13": {
       "stato": "in_coda"
@@ -1472,7 +1473,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552168,
+  "offset_telegram": 396552169,
   "riepilogo": "2026-12-20",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
