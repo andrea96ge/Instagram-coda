@@ -444,8 +444,9 @@
       "pubblicato_il": "2026-12-17T19:37"
     },
     "2026-12-21-reel-28": {
-      "stato": "in_attesa",
-      "hash": "0ce9decca85c"
+      "stato": "approvato",
+      "hash": "0ce9decca85c",
+      "approvato_il": "2026-12-21T08:26"
     },
     "2026-12-24-reel-24": {
       "stato": "in_coda"
@@ -1477,7 +1478,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552169,
+  "offset_telegram": 396552170,
   "riepilogo": "2026-12-21",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3305,7 +3306,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 556
       }
