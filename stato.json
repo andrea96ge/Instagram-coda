@@ -3282,7 +3282,9 @@
             "testo": "📣 Approva l'uscita (19:30)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "08:26"
           },
           {
             "chiave": "storia-2026-12-21-manuale-21",
