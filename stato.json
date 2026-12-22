@@ -326,7 +326,8 @@
       "pubblicato_il": "2026-12-20T18:39"
     },
     "2026-12-22-reel-13": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "be1a8932cd6a"
     },
     "2026-12-23-storia-30": {
       "stato": "in_coda"
