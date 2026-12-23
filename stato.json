@@ -338,7 +338,8 @@
       "hash": "619ab4c3c611"
     },
     "2026-12-23-cartellone-07": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "3a432ff19e90"
     },
     "2026-12-24-storia-23": {
       "stato": "in_coda"
