@@ -343,11 +343,13 @@
       "pubblicato_il": "2026-12-23T18:38"
     },
     "2026-12-23-cartellone-07": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "3a432ff19e90",
       "promemoria": true,
       "approvato_il": "2026-12-23T18:38",
-      "iniziata_il": "2026-12-23T18:38"
+      "iniziata_il": "2026-12-23T18:38",
+      "media_id": "18096539393215364",
+      "pubblicato_il": "2026-12-23T18:38"
     },
     "2026-12-24-storia-23": {
       "stato": "in_coda"
