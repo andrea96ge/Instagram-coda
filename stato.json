@@ -334,10 +334,11 @@
       "pubblicato_il": "2026-12-22T19:37"
     },
     "2026-12-23-storia-30": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "619ab4c3c611",
       "promemoria": true,
-      "approvato_il": "2026-12-23T18:38"
+      "approvato_il": "2026-12-23T18:38",
+      "iniziata_il": "2026-12-23T18:38"
     },
     "2026-12-23-cartellone-07": {
       "stato": "approvato",
