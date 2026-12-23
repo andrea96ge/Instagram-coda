@@ -3414,7 +3414,9 @@
             "testo": "📣 Approva le 2 uscite (12:30, 13:00)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "18:38"
           },
           {
             "chiave": "contatti",
