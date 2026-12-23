@@ -334,14 +334,16 @@
       "pubblicato_il": "2026-12-22T19:37"
     },
     "2026-12-23-storia-30": {
-      "stato": "in_attesa",
+      "stato": "approvato",
       "hash": "619ab4c3c611",
-      "promemoria": true
+      "promemoria": true,
+      "approvato_il": "2026-12-23T18:38"
     },
     "2026-12-23-cartellone-07": {
-      "stato": "in_attesa",
+      "stato": "approvato",
       "hash": "3a432ff19e90",
-      "promemoria": true
+      "promemoria": true,
+      "approvato_il": "2026-12-23T18:38"
     },
     "2026-12-24-storia-23": {
       "stato": "in_coda"
@@ -1490,7 +1492,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552171,
+  "offset_telegram": 396552179,
   "riepilogo": "2026-12-23",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3426,7 +3428,7 @@
           "ping": true,
           "sollecito": true
         },
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 584
       }
