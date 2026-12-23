@@ -335,7 +335,8 @@
     },
     "2026-12-23-storia-30": {
       "stato": "in_attesa",
-      "hash": "619ab4c3c611"
+      "hash": "619ab4c3c611",
+      "promemoria": true
     },
     "2026-12-23-cartellone-07": {
       "stato": "in_attesa",
