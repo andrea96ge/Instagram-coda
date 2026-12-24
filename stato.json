@@ -352,10 +352,11 @@
       "pubblicato_il": "2026-12-23T18:38"
     },
     "2026-12-24-storia-23": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "2dec18f3b955",
       "promemoria": true,
-      "approvato_il": "2026-12-24T23:32"
+      "approvato_il": "2026-12-24T23:32",
+      "iniziata_il": "2026-12-24T23:32"
     },
     "2026-12-25-lessico-08": {
       "stato": "in_coda"
