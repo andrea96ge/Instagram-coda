@@ -472,7 +472,8 @@
     },
     "2026-12-24-reel-24": {
       "stato": "in_attesa",
-      "hash": "48870b7b6ee9"
+      "hash": "48870b7b6ee9",
+      "promemoria": true
     },
     "2026-12-31-reel-25": {
       "stato": "in_coda"
