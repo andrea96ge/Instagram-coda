@@ -475,11 +475,13 @@
       "pubblicato_il": "2026-12-21T19:37"
     },
     "2026-12-24-reel-24": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "48870b7b6ee9",
       "promemoria": true,
       "approvato_il": "2026-12-24T23:32",
-      "iniziata_il": "2026-12-24T23:32"
+      "iniziata_il": "2026-12-24T23:32",
+      "media_id": "18152348992600544",
+      "pubblicato_il": "2026-12-24T23:32"
     },
     "2026-12-31-reel-25": {
       "stato": "in_coda"
