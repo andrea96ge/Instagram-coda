@@ -362,7 +362,8 @@
     },
     "2026-12-25-lessico-08": {
       "stato": "in_attesa",
-      "hash": "1365b0f12468"
+      "hash": "1365b0f12468",
+      "promemoria": true
     },
     "2026-12-26-storia-24": {
       "stato": "in_coda"
