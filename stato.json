@@ -371,10 +371,12 @@
       "promemoria": true
     },
     "2026-12-26-reel-14": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "497bae981e60",
       "approvato_il": "2026-12-26T10:48",
-      "iniziata_il": "2026-12-26T12:07"
+      "iniziata_il": "2026-12-26T12:07",
+      "media_id": "17964067599081559",
+      "pubblicato_il": "2026-12-26T12:07"
     },
     "2026-12-27-storia-31": {
       "stato": "in_coda"
