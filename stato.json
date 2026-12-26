@@ -361,7 +361,7 @@
       "pubblicato_il": "2026-12-24T23:32"
     },
     "2026-12-25-lessico-08": {
-      "stato": "in_attesa",
+      "stato": "saltato",
       "hash": "1365b0f12468",
       "promemoria": true
     },
