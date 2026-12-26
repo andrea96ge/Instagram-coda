@@ -367,7 +367,8 @@
     },
     "2026-12-26-storia-24": {
       "stato": "in_attesa",
-      "hash": "f045ce9a6bb2"
+      "hash": "f045ce9a6bb2",
+      "promemoria": true
     },
     "2026-12-26-reel-14": {
       "stato": "in_attesa",
