@@ -366,13 +366,14 @@
       "promemoria": true
     },
     "2026-12-26-storia-24": {
-      "stato": "in_attesa",
+      "stato": "rifiutato",
       "hash": "f045ce9a6bb2",
       "promemoria": true
     },
     "2026-12-26-reel-14": {
-      "stato": "in_attesa",
-      "hash": "497bae981e60"
+      "stato": "approvato",
+      "hash": "497bae981e60",
+      "approvato_il": "2026-12-26T10:48"
     },
     "2026-12-27-storia-31": {
       "stato": "in_coda"
@@ -1515,7 +1516,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552183,
+  "offset_telegram": 396552190,
   "riepilogo": "2026-12-26",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3593,7 +3594,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 630
       }
