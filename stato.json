@@ -379,7 +379,7 @@
       "pubblicato_il": "2026-12-26T12:07"
     },
     "2026-12-27-storia-31": {
-      "stato": "in_attesa",
+      "stato": "rifiutato",
       "hash": "5672f75eb8a0"
     },
     "2026-12-29-reel-15": {
@@ -1505,8 +1505,9 @@
       "pubblicato_il": "2026-12-13T13:37"
     },
     "2026-12-27-ironico-11": {
-      "stato": "in_attesa",
-      "hash": "ed227ce4516e"
+      "stato": "approvato",
+      "hash": "ed227ce4516e",
+      "approvato_il": "2026-12-27T11:07"
     },
     "2026-12-20-ironico-10": {
       "stato": "pubblicato",
@@ -1521,7 +1522,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552190,
+  "offset_telegram": 396552193,
   "riepilogo": "2026-12-27",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3653,7 +3654,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 646
       }
