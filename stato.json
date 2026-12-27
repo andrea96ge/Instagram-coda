@@ -1505,9 +1505,10 @@
       "pubblicato_il": "2026-12-13T13:37"
     },
     "2026-12-27-ironico-11": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "ed227ce4516e",
-      "approvato_il": "2026-12-27T11:07"
+      "approvato_il": "2026-12-27T11:07",
+      "iniziata_il": "2026-12-27T14:38"
     },
     "2026-12-20-ironico-10": {
       "stato": "pubblicato",
