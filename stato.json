@@ -383,9 +383,10 @@
       "hash": "5672f75eb8a0"
     },
     "2026-12-29-reel-15": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "74417f35bf5f",
-      "approvato_il": "2026-12-29T08:09"
+      "approvato_il": "2026-12-29T08:09",
+      "iniziata_il": "2026-12-29T19:38"
     },
     "2026-12-30-cartellone-08": {
       "stato": "in_coda"
