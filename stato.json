@@ -383,7 +383,8 @@
       "hash": "5672f75eb8a0"
     },
     "2026-12-29-reel-15": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "74417f35bf5f"
     },
     "2026-12-30-cartellone-08": {
       "stato": "in_coda"
