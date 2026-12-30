@@ -392,7 +392,8 @@
     },
     "2026-12-30-cartellone-08": {
       "stato": "in_attesa",
-      "hash": "8c7513bfc5c6"
+      "hash": "8c7513bfc5c6",
+      "promemoria": true
     },
     "2026-12-31-storia-26": {
       "stato": "in_coda"
