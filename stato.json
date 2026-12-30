@@ -391,10 +391,11 @@
       "pubblicato_il": "2026-12-29T19:38"
     },
     "2026-12-30-cartellone-08": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "8c7513bfc5c6",
       "promemoria": true,
-      "approvato_il": "2026-12-30T18:38"
+      "approvato_il": "2026-12-30T18:38",
+      "iniziata_il": "2026-12-30T18:38"
     },
     "2026-12-31-storia-26": {
       "stato": "in_coda"
