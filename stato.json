@@ -400,10 +400,12 @@
       "pubblicato_il": "2026-12-30T18:38"
     },
     "2026-12-31-storia-26": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "4560ea8d0091",
       "approvato_il": "2026-12-31T08:21",
-      "iniziata_il": "2026-12-31T12:37"
+      "iniziata_il": "2026-12-31T12:37",
+      "media_id": "18136318556477237",
+      "pubblicato_il": "2026-12-31T12:37"
     },
     "2027-01-01-lessico-09": {
       "stato": "in_coda"
