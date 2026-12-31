@@ -400,7 +400,8 @@
       "pubblicato_il": "2026-12-30T18:38"
     },
     "2026-12-31-storia-26": {
-      "stato": "in_coda"
+      "stato": "in_attesa",
+      "hash": "4560ea8d0091"
     },
     "2027-01-01-lessico-09": {
       "stato": "in_coda"
