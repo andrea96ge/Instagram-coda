@@ -510,10 +510,12 @@
       "pubblicato_il": "2026-12-24T23:32"
     },
     "2026-12-31-reel-25": {
-      "stato": "pubblicazione_in_corso",
+      "stato": "pubblicato",
       "hash": "358ec66f0f43",
       "approvato_il": "2026-12-31T08:21",
-      "iniziata_il": "2026-12-31T18:07"
+      "iniziata_il": "2026-12-31T18:07",
+      "media_id": "18044754326716068",
+      "pubblicato_il": "2026-12-31T18:07"
     },
     "2027-01-04-reel-29": {
       "stato": "in_coda"
