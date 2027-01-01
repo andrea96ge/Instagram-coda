@@ -1570,54 +1570,6 @@
   },
   "gestione": {
     "giorni": {
-      "2026-11-21": {
-        "voci": [
-          {
-            "chiave": "approva",
-            "testo": "📣 Approva le 2 uscite (10:30, 12:00)",
-            "tasto": "📣 Approva",
-            "auto": true,
-            "richiamo": true,
-            "fatto": true,
-            "fatto_alle": "07:38"
-          },
-          {
-            "chiave": "contatti",
-            "testo": "🤝 15 min di contatti: 5 commenti e risposte",
-            "tasto": "🤝 Contatti",
-            "richiamo": true,
-            "impegno": true
-          },
-          {
-            "chiave": "una-Risposta salvata «cartellone» con il lis",
-            "testo": "📌 Risposta salvata «cartellone»",
-            "tasto": "📌 Cartellone",
-            "una_volta": "Risposta salvata «cartellone» con il listino: chiedi a Claude i passaggi."
-          }
-        ],
-        "inviati": {
-          "sollecito": true,
-          "sera": true
-        },
-        "visto": true,
-        "entro": null,
-        "messaggio": 179,
-        "bilancio": {
-          "contatti": false,
-          "approva": true,
-          "storie": [
-            0,
-            0
-          ],
-          "voci": [
-            1,
-            3
-          ],
-          "entro": null,
-          "rispettato": null,
-          "visto": true
-        }
-      },
       "2026-11-22": {
         "voci": [
           {
@@ -3666,12 +3618,40 @@
           "rispettato": null,
           "visto": true
         }
+      },
+      "2027-01-01": {
+        "voci": [
+          {
+            "chiave": "approva",
+            "testo": "📣 Approva l'uscita (13:30)",
+            "tasto": "📣 Approva",
+            "auto": true,
+            "richiamo": true
+          },
+          {
+            "chiave": "contatti",
+            "testo": "🤝 15 min di contatti: 5 commenti e risposte",
+            "tasto": "🤝 Contatti",
+            "richiamo": true,
+            "impegno": true
+          },
+          {
+            "chiave": "una-Risposta salvata «cartellone» con il lis",
+            "testo": "📌 Risposta salvata «cartellone»",
+            "tasto": "📌 Cartellone",
+            "una_volta": "Risposta salvata «cartellone» con il listino: chiedi a Claude i passaggi."
+          }
+        ],
+        "inviati": {},
+        "visto": false,
+        "entro": null,
+        "messaggio": 705
       }
     },
     "fatti_una_volta": [
       "Prima del post di oggi alle 15: nella bio di Instagram metti il link https://weboperadesign.com (Modifica profilo, Link).",
       "Permesso per leggere gli Insights: chiedi a Claude i passaggi."
     ],
-    "fissato": 689
+    "fissato": 705
   }
 }
