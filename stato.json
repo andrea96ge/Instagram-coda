@@ -408,8 +408,9 @@
       "pubblicato_il": "2026-12-31T12:37"
     },
     "2027-01-01-lessico-09": {
-      "stato": "in_attesa",
-      "hash": "e184668cc9ea"
+      "stato": "approvato",
+      "hash": "e184668cc9ea",
+      "approvato_il": "2027-01-01T12:29"
     },
     "2027-01-02-reel-16": {
       "stato": "in_coda"
@@ -1547,7 +1548,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552198,
+  "offset_telegram": 396552200,
   "riepilogo": "2027-01-01",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3643,7 +3644,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 705
       }
