@@ -408,9 +408,10 @@
       "pubblicato_il": "2026-12-31T12:37"
     },
     "2027-01-01-lessico-09": {
-      "stato": "approvato",
+      "stato": "pubblicazione_in_corso",
       "hash": "e184668cc9ea",
-      "approvato_il": "2027-01-01T12:29"
+      "approvato_il": "2027-01-01T12:29",
+      "iniziata_il": "2027-01-01T13:37"
     },
     "2027-01-02-reel-16": {
       "stato": "in_coda"
