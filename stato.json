@@ -3626,7 +3626,9 @@
             "testo": "📣 Approva l'uscita (12:00)",
             "tasto": "📣 Approva",
             "auto": true,
-            "richiamo": true
+            "richiamo": true,
+            "fatto": true,
+            "fatto_alle": "07:50"
           },
           {
             "chiave": "contatti",
