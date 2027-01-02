@@ -416,8 +416,9 @@
       "pubblicato_il": "2027-01-01T13:37"
     },
     "2027-01-02-reel-16": {
-      "stato": "in_attesa",
-      "hash": "6bac9a25ca2c"
+      "stato": "approvato",
+      "hash": "6bac9a25ca2c",
+      "approvato_il": "2027-01-02T07:50"
     },
     "2027-01-05-reel-17": {
       "stato": "in_coda"
@@ -1552,7 +1553,7 @@
       "stato": "in_coda"
     }
   },
-  "offset_telegram": 396552201,
+  "offset_telegram": 396552202,
   "riepilogo": "2027-01-02",
   "promemoria": {
     "calendario-link": "2026-11-07T10:37",
@@ -3642,7 +3643,7 @@
           }
         ],
         "inviati": {},
-        "visto": false,
+        "visto": true,
         "entro": null,
         "messaggio": 714
       }
